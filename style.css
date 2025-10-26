@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(rgb(184, 191, 241), rgb(165, 171, 221), rgb(95, 107, 195), rgb(32, 46, 154), rgb(50, 62, 152));
+}
+
+.main {
+    height: 65%;
+    width: 40%;
+    border: solid rgb(7, 12, 53) 4px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 8px;
+    border-radius: 20px;
+    background-color: rgb(11, 18, 73);
+
+}
+
+.Contain {
+    height: 90%;
+    width: 99%;
+    border: solid rgb(18, 27, 93) 4px;
+    border-radius: 10px;
+    background-color: rgb(11, 15, 51);
+    text-align: center;
+    padding-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#heading {
+    color: rgb(179, 213, 242);
+    font-weight: 900;
+    font-size: 45px;
+}
+
+.Contain p {
+    color: rgb(8, 201, 201);
+}
+
+#Heading-two {
+    color: rgb(81, 255, 255);
+    font-size: 25px;
+    text-transform: capitalize;
+    display: none;
+}
+
+#Guess {
+    background-color: aliceblue;
+    color: black;
+    height: 6vh;
+    width: 17vw;
+    position: relative;
+    left: 27%;
+    outline: none;
+    border: none;
+    border-radius: 17px;
+    margin-top: 10px;
+}
+
+#Guess i {
+    font-size: 30px;
+}
+
+#Guess-input {
+    height: 3.5vh;
+    width: 10vw;
+    padding-left: 10px;
+    font-weight: 900;
+    font-size: 20px;
+    border: none;
+    outline: none;
+}
+
+.Check {
+    height: 5vh;
+    width: 10vw;
+    position: relative;
+    left: 36%;
+    background: radial-gradient(rgb(103, 75, 136), rgb(137, 102, 161), rgb(175, 150, 222));
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    outline: none;
+    border: none;
+    margin-top: 10px;
+    border-radius: 15px;
+    transition: all 0.6s;
+}
+
+.Check:hover {
+    background: radial-gradient(rgb(53, 32, 77), rgb(79, 54, 96), rgb(112, 94, 146));
+}
+
+#lives {
+    color: rgb(81, 255, 255);
+    font-size: 25px;
+    text-transform: capitalize;
+    display: none;
+}
+
+#result {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 25px;
+    text-transform: capitalize;
+}
+#result2 {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 24px;
+    text-transform: capitalize;
+}
+
+@media only screen and (max-width:1440px){
+    .main {
+    height: 65%;
+    width: 40%;
+}
+.Contain {
+    height: 90%;
+    width: 99%;
+}
+#heading {
+    font-size: 40px;
+}
+#Heading-two {
+    font-size: 22px;
+}
+
+#Guess {
+    height: 5vh;
+    width: 16vw;
+    margin-top: 10px;
+}
+#Guess i {
+    font-size: 25px;
+}
+#Guess-input {
+    height: 3vh;
+    width: 10vw;
+    font-size: 18px;
+}
+.Check {
+    height: 6vh;
+    width: 8vw;
+    font-size: 16px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#lives {
+    color: rgb(81, 255, 255);
+    font-size: 18px;
+    text-transform: capitalize;
+    display: none;
+}
+
+#result {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 18px;
+    text-transform: capitalize;
+}
+#result2 {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 18px;
+    text-transform: capitalize;
+}
+}
+@media only screen and (max-width:1240px){
+    .main {
+    height: 65%;
+    width: 55%;
+}
+.Contain {
+    height: 90%;
+    width: 99%;
+}
+#heading {
+    font-size: 35px;
+}
+#Heading-two {
+    font-size: 20px;
+}
+
+#Guess {
+    height: 6vh;
+    width: 24vw;
+    margin-top: 10px;
+    left: 28%;
+}
+#Guess i {
+    font-size: 25px;
+}
+#Guess-input {
+    height: 3vh;
+    width: 12vw;
+    font-size: 16px;
+}
+.Check {
+    height: 6vh;
+    width: 12vw;
+    font-size: 14px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    left: 39%;
+}
+
+#lives {
+    color: rgb(81, 255, 255);
+    font-size: 15px;
+    text-transform: capitalize;
+    display: none;
+}
+
+#result {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 15px;
+    text-transform: capitalize;
+}
+#result2 {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 15px;
+    text-transform: capitalize;
+}
+}
+@media only screen and (max-width:770px){
+    .main {
+    height: 79%;
+    width: 65%;
+}
+.Contain {
+    height: 90%;
+    width: 99%;
+}
+#heading {
+    font-size: 35px;
+}
+#Heading-two {
+    font-size: 22px;
+}
+
+#Guess {
+    height: 6vh;
+    width: 24vw;
+    margin-top: 10px;
+    left: 29%;
+}
+#Guess i {
+    font-size: 25px;
+}
+#Guess-input {
+    height: 3.5vh;
+    width: 13vw;
+    font-size: 16px;
+}
+.Check {
+    height: 6vh;
+    width: 12vw;
+    font-size: 14px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    left: 40%;
+}
+
+#lives {
+    color: rgb(81, 255, 255);
+    font-size: 17px;
+    text-transform: capitalize;
+    display: none;
+}
+
+#result {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 17px;
+    text-transform: capitalize;
+}
+#result2 {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 17px;
+    text-transform: capitalize;
+}
+}
+@media only screen and (max-width:470px){
+    .main {
+    height: 80%;
+    width: 75%;
+}
+.Contain {
+    height: 90%;
+    width: 99%;
+}
+#heading {
+    font-size: 30px;
+}
+#Heading-two {
+    font-size: 20px;
+}
+
+#Guess {
+    height: 6vh;
+    width: 30vw;
+    margin-top: 10px;
+    left: 29%;
+}
+#Guess i {
+    font-size: 22px;
+}
+#Guess-input {
+    height: 3.5vh;
+    width: 16vw;
+    font-size: 16px;
+}
+.Check {
+    height: 6vh;
+    width: 16vw;
+    font-size: 14px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    left: 40%;
+}
+
+#lives {
+    color: rgb(81, 255, 255);
+    font-size: 15px;
+    text-transform: capitalize;
+    display: none;
+}
+
+#result {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 15px;
+    text-transform: capitalize;
+}
+#result2 {
+    display: none;
+    margin-top: 7px;
+    color: rgb(81, 255, 255);
+    font-size: 15px;
+    text-transform: capitalize;
+}
+}
